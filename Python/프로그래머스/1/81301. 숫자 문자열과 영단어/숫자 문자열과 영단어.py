@@ -11,10 +11,7 @@ def solution(s):
 	    "eight" : "8",
 	    "nine" : "9"
     }
-    arr = list(dic_num.keys())
-    for i in range(10):
-        if arr[i] in s:
-            s = s.replace(arr[i], dic_num[arr[i]])
+    for key, value in dic_num.items():
+        s = s.replace(key, value)
     
     return int(s)
-    
